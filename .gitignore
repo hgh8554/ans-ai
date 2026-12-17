@@ -1,0 +1,41 @@
+# --- model weights & checkpoints (never published here) ---
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+checkpoints/
+out/
+
+# --- audio / image artefacts ---
+*.wav
+*.flac
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+samples/
+
+# --- data caches ---
+data/
+hf_cache/
+.cache/
+__pycache__/
+*.py[cod]
+
+# --- local state ---
+logs/
+*.log
+*.jsonl
+.env
+.env.*
+.venv/
+venv/
+.DS_Store
+
+# --- editors ---
+.idea/
+.vscode/
