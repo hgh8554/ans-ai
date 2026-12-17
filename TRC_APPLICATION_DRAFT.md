@@ -1,7 +1,7 @@
 # Google TPU Research Cloud — application draft (copy & paste)
 
 Status: **draft, not submitted.** Everything in the “paste this” blocks is plain English ready for the
-TRC interest form at <https://sites.research.google/trc>. Fill the four `<<…>>` placeholders, read the
+TRC interest form at <https://sites.research.google/trc>. Fill the placeholders marked `YOUR_GCP_PROJECT_ID`, read the
 submission notes at the bottom, then submit.
 
 ---
@@ -13,7 +13,7 @@ submission notes at the bottom, then submit.
 | **Affiliation** | `Independent researcher — ANS AI project`  (the field is free text; a school or club name may be used instead — see note 5) |
 | **Job title / role** | `Researcher and developer` |
 | **Country** | Republic of Korea |
-| **Google Cloud project ID** | `<<your GCP project ID>>` — must exist before submission and have billing enabled (note 2) |
+| **Google Cloud project ID** | `YOUR_GCP_PROJECT_ID` — must exist before submission and have billing enabled (note 2) |
 | **Project / repository URL** | `https://github.com/hgh8554/ans-ai` |
 | **How did you hear about the TRC program?** | `Through Google's public Cloud TPU documentation and the TRC site while looking for compute to scale an open from-scratch language model.` |
 

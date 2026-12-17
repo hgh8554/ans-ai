@@ -77,9 +77,9 @@ uint16 stream with a document-level 1 % validation split:
 | Item | Value |
 |---|---|
 | Data | **403,990 conversations · 84.5M tokens** (17 source configs) |
-| Content | smol-smoltalk / smoltalk magpie·rewrite·summarize·constraints, oasst2 en·ko, kullm-v2, open-korean-instructions, aya ko, emoji preference pairs + our own Korean emoji-chat templates, aya en/zh/ja, ultrachat-200k multi-turn, OpenR1-Math `<think>` traces, and **our own `<tool_call>web_search({…})</tool_call>` protocol set** in ko/en/zh/ja |
+| Content | smol-smoltalk / smoltalk magpie·rewrite·summarize·constraints, oasst2 en·ko, kullm-v2, open-korean-instructions, aya ko, emoji preference pairs + our own Korean emoji-chat templates, aya en/zh/ja, ultrachat-200k multi-turn, OpenR1-Math `<​think>` traces, and **our own `<​tool_call>web_search({…})<​/tool_call>` protocol set** in ko/en/zh/ja |
 | Objective | loss only on assistant tokens plus their trailing `eos`; prompt and role tokens masked |
-| Template | `<|bos|>[<|system|>…<|eos|>]<|user|>…<|eos|><|assistant|>…<|eos|>` |
+| Template | `<​|bos|>[<​|system|>…<​|eos|>]<​|user|>…<​|eos|><​|assistant|>…<​|eos|>` |
 | Run | continues from the pretraining checkpoint, bs 24 × accum 2, lr 1e-4 → 1e-5, 3 epochs / 2.2 h cap |
 | Progress at publication | validation loss **1.99** at step 2,700 of 5,154 (epoch 1.6) |
 
@@ -133,7 +133,7 @@ shuffle, 80 sampled utterances came from one speaker; with it, 24).
 ### 4.2 Tokenizer
 
 One shared character vocabulary of **4,329 symbols** (Hangul, Hanzi, Kana, Latin, Cyrillic, digits) plus
-IDs 3–8 reserved for language tags `<ko> <en> <zh> <ja> <es> <fr>`. The STT **emits** the tag and the TTS
+IDs 3–8 reserved for language tags `<​ko> <​en> <​zh> <​ja> <​es> <​fr>`. The STT **emits** the tag and the TTS
 **consumes** it, so a single pair of models covers six languages and reports which one it heard.
 Normalisation is NFKC plus Latin-only accent folding — Kana dakuten must survive (`ボイス` must not
 become `ホイス`, a bug found and fixed by test).
