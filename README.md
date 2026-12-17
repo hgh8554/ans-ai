@@ -48,7 +48,7 @@ of the code in this repository's architecture.
 | Item | Value |
 |---|---|
 | Data | **403,990 conversations / 84.5M tokens** over 17 source configs (Korean & English instructions, multi-turn chat, zh/ja instructions, `<​think>` reasoning traces, emoji dialogue, our own `<​tool_call>` protocol set) |
-| Supervision | assistant tokens only (prompt masked), chat template `<​|bos|><​|system|>…<​|eos|><​|user|>…<​|eos|><​|assistant|>…<​|eos|>` |
+| Supervision | assistant tokens only (prompt masked) · template `<​\|bos\|><​\|system\|>…<​\|eos\|><​\|user\|>…<​\|eos\|><​\|assistant\|>…<​\|eos\|>` |
 | Progress | running at the time of writing — validation loss **1.99** at step 2,700 of 5,154 (epoch 1.6) |
 
 ### ANS-VisionGen — 256×256 text-to-image
